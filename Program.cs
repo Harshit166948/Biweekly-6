@@ -14,6 +14,14 @@ class Customer
         Email = email;
 
     }
+    public void Display()
+{
+    Console.WriteLine($"ID: {Id}");
+    Console.WriteLine($"Name: {Name}");
+    Console.WriteLine($"Email: {Email}");
+    Console.WriteLine();
+}
+
 }
 
 class Program
@@ -23,17 +31,11 @@ class Program
         Customer cust1 = new Customer(1, "John Doe", "john.doe@example.com");
         Customer cust2 = new Customer(2, "Jane Smith", "jane.smith@example.com");
 
-        Console.WriteLine("Customer 1 information: ");
-        Console.WriteLine("ID:" + cust1.Id);
-        Console.WriteLine("Name:" + cust1.Name);
-        Console.WriteLine("Email:" + cust1.Email);
-        Console.WriteLine();
+        foreach (var customer in customers)
+{
+    customer.Display();
+}
 
-
-        Console.WriteLine("Customer 2 information: ");
-        Console.WriteLine("ID:" + cust2.Id);
-        Console.WriteLine("Name:" + cust2.Name);
-        Console.WriteLine("Email:" + cust2.Email);
 
     }
 
